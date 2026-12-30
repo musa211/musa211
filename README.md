@@ -1,13 +1,10 @@
-## Hi there, I'm Musa  👋
+## Hi there, I'm Musa! 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=musa211&label=Profile%20views&color=0e75b6&style=flat" alt="musa211" /> </p>
-
-### I'm a Computer Science student at Florida International University! 🌴☀️
-
-- 📱 I'm currently working on an Android App
-- 📖 Android Mobile development
-- ✍️ 2022 Goals: Learning Kotlin
-- 🗣️ Fun fact: I speak two languages; **English and Kreyol Ayisyen**
+- 📱 Building mobile experiences for **Microsoft Copilot**
+- 🛠️ **Kotlin**, **Jetpack Compose** and **Swift**
+- 🎯 2027 goals: more **Swift**, more AI agents
+- 🌴 Florida ➡️ Seattle 🌲
+- 🗣️ Fun fact: I speak two languages; **English and Kreyòl**
 
 ### Connect with me:
 
@@ -70,6 +67,8 @@
 <!-- <img align="left" alt="Adobe Spark" width="26px" src="https://spark.adobe.com/images/SPRK_color_v2@2x.svg" /> -->
 
 ---
+
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=musa211&label=Profile%20views&color=0e75b6&style=flat" alt="musa211" /> </p>
 
 <!-- &show_icons=true&locale=en&layout=compact -->
 
