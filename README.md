@@ -8,7 +8,7 @@
 
 ### Connect with me:
 
-[<img align="left" alt="codeSTACKr | LinkedIn" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+[<img align="left" alt="LinkedIn" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
 
 <br />
 
@@ -70,7 +70,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=musa211&label=Profile%20views&color=0e75b6&style=flat" alt="musa211" /> </p>
 
-<!-- &show_icons=true&locale=en&layout=compact -->
 
 <details>
   <summary>👻Language Stats</summary>
@@ -86,4 +85,4 @@
 
 </details>
 
-[linkedin]: https://www.linkedin.com/in/musa-j211
+[linkedin]: https://www.linkedin.com/in/musajean/
